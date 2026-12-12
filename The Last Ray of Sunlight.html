@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Last Ray of Sunlight</title>
+  <meta name="claude:search" content="A first-person 3D claymation space adventure game. Land on Mercury, refuel your ship while defending a station from aliens, talk to Bix, and escape a rogue black hole. Looks like a plasticine cartoon shooter with survival mechanics.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="hud"><div id="cross"></div><div id="vig"></div><div id="fade"></div>
+<div id="bars"><div class="b"><i id="hp"></i><span id="lh">HEALTH</span></div><div class="b sh"><i id="sh"></i><span id="ls">SHIELD</span></div><div class="b fu"><i id="fu"></i><span id="fut">SHIP FUEL 0%</span></div></div>
+<div id="wp"></div><div id="scrapHud"><span id="scrapLabel">CHATARRA</span><b id="scrapCount">0</b></div><div id="obj"></div><div id="eta"></div><div id="planet" aria-live="polite">MERCURIO</div><div id="pr"></div><div id="al"></div><div id="ts"></div><div id="fh" style="position:absolute;left:50%;bottom:16px;transform:translateX(-50%);font-size:15px;background:#0009;border:2px solid var(--t);border-radius:14px;padding:6px 14px;display:none;max-width:90%;text-align:center"></div></div>
+<div class="ov" id="menu"><h1>THE LAST RAY<br>OF SUNLIGHT</h1><p class="tag" id="tg">“When the light fades, the journey begins.”</p>
+<button id="bN">NEW GAME</button><button id="openSettings">⚙ CONFIGURACIÓN</button><p id="best" class="tag"></p>
+<p class="sm" id="sm">WASD move · Shift run · Space jump · Mouse look/fire · RMB aim · E interact · R reload · Q swap weapon · Tab inventory · M map · Esc pause</p></div>
+<div class="ov" id="settings"><h2 id="settingsTitle">CONFIGURACIÓN</h2><div class="settings-card"><label><span id="volumeLabel">Volumen</span><input id="volumeControl" type="range" min="0" max="100" value="70"><output id="volumeValue">70%</output></label><label><span id="sensitivityLabel">Sensibilidad</span><input id="sensitivityControl" type="range" min="25" max="200" value="100"><output id="sensitivityValue">100%</output></label><div class="setting-row"><span id="qualityLabel">Calidad</span><button id="bQ">CALIDAD: ALTA</button></div><div class="setting-row"><span id="languageLabel">Idioma</span><button id="bG"></button></div><div class="setting-row" id="difficultyRow"><span id="difficultyLabel">Dificultad</span><select id="difficultyControl"><option value="easy">Fácil</option><option value="normal" selected>Normal</option><option value="hard">Difícil</option></select></div></div><button id="closeSettings">LISTO</button><button id="resumeSettings" class="secondary" style="display:none">CONTINUAR</button><button id="returnMenuSettings" class="secondary" style="display:none">REGRESAR AL MENÚ</button></div>
+<div class="ov" id="intro"><h2 id="it" style="max-width:760px;color:#fff7e6;text-shadow:none"></h2><p class="sm" id="ih">click to skip</p></div>
+<div class="ov" id="lock"><h1 style="font-size:clamp(28px,5vw,56px)">THE LAST RAY<br>OF SUNLIGHT</h1><p class="tag" id="lt">Tip: the station only pumps while you stay close. Bix has a coolant sale.</p><button id="bL">CONTINUE</button><button id="bM" class="secondary">RETURN TO MENU</button></div>
+<div class="ov" id="dlg"><div id="dbox"><div id="dn"></div><div id="dt"></div><div id="dc"></div></div></div>
+<div class="ov" id="pan"><div id="pc"></div></div>
+<div class="ov" id="end"><h1 id="eh" style="font-size:clamp(34px,6vw,70px)"></h1><p class="tag" id="ep"></p><button id="bR">PLAY AGAIN</button></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="gltf-loader.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
