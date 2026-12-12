@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thelastrayofsunlight.vercel.app/sitemap.xml
